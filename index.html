@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRACTICE ACTIVITY</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        input{
+            border-radius: 15px;
+            padding: 10px;
+            margin-top: 20px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .container{
+            margin: auto;
+            width: 1000%;
+            padding: 20px;
+            background-color: rgb(230, 243, 88);
+            border-radius: 1%;
+        }
+
+    </style>
+</head>
+<body>
+
+
+    <form onsubmit="authenticate()">
+        <div class="container">
+        <h3>LOGIN</h3>
+        <label> Username </label>
+        <input type="text" id="uname" placeholder="Enter Username" required>
+        <br>
+        <br>
+        <label> Password </label>
+        <input type="password" id="pwrd" placeholder="Enter Password" minlength="5"
+        maxlength="20" required>
+        <br>
+        <input type="submit" value="login">
+        </div>
+
+    </form>
+
+    <script>
+        function authenticate(){
+            var username = document.getElementById('uname').value;
+            var password = document.getElementById('pwrd').value;
+
+            if(username === 'JaneJuliet' && password === '12345678'){
+                alert ("Welcome " + username);
+            }else{
+                alert ("Invalid Username or Password");
+            }
+        }
+
+
+    </script>
+
+</body>
+</html>
